@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e298-index-v5-2026-11-25",
+  "seal": "OMEGA-000000258",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T16:37:43Z",
+  "sealed_merkle_root": "3d41b2b3bf7537dd43a25053f9f54981c19a89764c7b453ea173e9a2b31988da",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]

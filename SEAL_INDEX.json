@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e298-index-v5-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e298-index-v5-2026-11-25/",
+   "decision_id": "fd_f19fcf9d32ea4e9dac410ce5",
+   "ip_flagged": 0,
+   "merkle_root": "3d41b2b3bf7537dd43a25053f9f54981c19a89764c7b453ea173e9a2b31988da",
+   "seal_label": "OMEGA-000000258",
+   "seal_number": 258,
+   "sealed_at": "2026-11-25T16:37:43Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e298_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e298.verify.v1\", \"checks\": 15, \"passed\": 15, \"failed\": [], \"totals\": {\"evolutions\": 54, \"seals\": 54, \"allowed\": 54, \"supported_hypotheses\": 2"
+  }
+ }
+}
